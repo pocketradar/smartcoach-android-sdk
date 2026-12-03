@@ -19,13 +19,14 @@ rules idiomatically per conventions.md's "Mapping the contract" instead of pasti
 - The session is `connected` or `measuring`. Settings calls from any other state throw
   `invalidSessionState`.
 
-## The three settings
+## The settings
 
 | Call | Value type | Effect | Devices |
 |---|---|---|---|
 | `SmartCoach.setMeasurementUnit(unit)` | `RadarMeasurementUnit` (`mph` / `kph`) | The radar displays and reports in this unit; `MeasurementData.measurement` follows it. | SmartCoach 1 & 2 |
 | `SmartCoach.setSpeedRange(range)` | `RadarSpeedRange` | The radar ignores readings outside the window. | SmartCoach 1 & 2 |
 | `SmartCoach.setSensitivity(sensitivity)` | `RadarSensitivity` | Detection sensitivity, 1 (least) … 10 (default). | SmartCoach 1 only |
+| `SmartCoach.setPrivacyMode(enabled)` | `Boolean` | Privacy mode: the radar hides speeds on its display but still reports them to the app. | SmartCoach 2 only |
 
 `RadarSpeedRange(lowMPH, highMPH)` and `RadarSensitivity(level)` **return `null`** for
 values outside the hardware limits (`25 ≤ low ≤ high ≤ 130` mph; level `1…10`). A `null`
@@ -111,7 +112,8 @@ sensitivity; the app owns those values.
 - **Validate with the value types' factories**, never by hand; the SDK will not send an
   invalid value.
 - **`setSensitivity` throws `featureNotSupported` on SmartCoach 2.** Hide or disable the
-  control when `radar.deviceType == DeviceType.smartCoach2`.
+  control when `radar.deviceType == DeviceType.smartCoach2`. `setPrivacyMode` is the
+  reverse: it throws `featureNotSupported` on SmartCoach 1.
 - **One setting at a time.** Calls are serialized inside the SDK (a second call waits for
   the first); awaiting them in sequence is fine, but don't fire several concurrently from
   the UI and expect ordering.

@@ -2,6 +2,19 @@
 
 All notable changes to the SmartCoach Android SDK. The SDK is in beta; APIs may change between releases.
 
+## 0.2.0-beta.3
+
+### Added
+
+- `setPrivacyMode(enabled)` hides speeds on a SmartCoach 2 radar's display while the app keeps
+  receiving them. Throws `featureNotSupported` on SmartCoach 1.
+
+### Known limitations
+
+- A SmartCoach 2 can freeze and drop the connection a few seconds after reporting a speed,
+  with privacy mode on or off. This is in the radar firmware. The SDK reconnects on its own and
+  the session reports the radar as connected, not measuring.
+
 ## 0.2.0-beta.2
 
 ### Fixed
