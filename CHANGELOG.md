@@ -2,6 +2,14 @@
 
 All notable changes to the SmartCoach Android SDK. The SDK is in beta; APIs may change between releases.
 
+## 0.2.0-beta.4
+
+### Changed
+
+- Radars advertising a `PR-` name are found by the scan, alongside `SC-` and `MM-`.
+- SmartCoach 2 radars use a new customer ID and encryption key. Radars on firmware older than
+  the `PR-` naming update no longer connect or report speeds; update their firmware.
+
 ## 0.2.0-beta.3
 
 ### Added
