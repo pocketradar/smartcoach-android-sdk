@@ -3,15 +3,16 @@
   <groupId>com.pocketradar</groupId>
   <artifactId>smartcoach</artifactId>
   <versioning>
-    <latest>0.2.0-beta.5</latest>
-    <release>0.2.0-beta.5</release>
+    <latest>0.2.0-beta.6</latest>
+    <release>0.2.0-beta.6</release>
     <versions>
       <version>0.2.0-beta.1</version>
       <version>0.2.0-beta.2</version>
       <version>0.2.0-beta.3</version>
       <version>0.2.0-beta.4</version>
       <version>0.2.0-beta.5</version>
+      <version>0.2.0-beta.6</version>
     </versions>
-    <lastUpdated>20261204185714</lastUpdated>
+    <lastUpdated>20261204210012</lastUpdated>
   </versioning>
 </metadata>
