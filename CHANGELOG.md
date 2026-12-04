@@ -2,6 +2,14 @@
 
 All notable changes to the SmartCoach Android SDK. The SDK is in beta; APIs may change between releases.
 
+## 0.2.0-beta.6
+
+### Fixed
+
+- Changing the speed range or sensitivity on a SmartCoach 1 no longer stops a measurement. The
+  radar stops measuring when it takes new parameters; the SDK now starts it again once the
+  radar accepts them if it was measuring before.
+
 ## 0.2.0-beta.5
 
 ### Added
