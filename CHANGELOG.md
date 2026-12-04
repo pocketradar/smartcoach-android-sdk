@@ -2,6 +2,14 @@
 
 All notable changes to the SmartCoach Android SDK. The SDK is in beta; APIs may change between releases.
 
+## 0.2.0-beta.7
+
+### Fixed
+
+- A SmartCoach 2 radar that is already set to km/h when it connects now reports km/h, and its
+  speeds arrive converted to km/h. Before, the SDK only learned the unit when it changed, so
+  those speeds arrived as unconverted mph values with an unknown unit.
+
 ## 0.2.0-beta.6
 
 ### Fixed
