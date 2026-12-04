@@ -2,6 +2,15 @@
 
 All notable changes to the SmartCoach Android SDK. The SDK is in beta; APIs may change between releases.
 
+## 0.2.0-beta.8
+
+### Fixed
+
+- A SmartCoach 1 set to km/h now delivers speeds in km/h, as `MeasurementData` documents and
+  as SmartCoach 2 radars and the iOS SDK already do. Before, it delivered the mph value the
+  radar sends, labelled km/h. If your app worked around this by treating every SmartCoach 1
+  speed as mph, convert with `measurement.converted(to = RadarMeasurementUnit.mph)` instead.
+
 ## 0.2.0-beta.7
 
 ### Fixed
