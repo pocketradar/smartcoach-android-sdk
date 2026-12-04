@@ -2,6 +2,29 @@
 
 All notable changes to the SmartCoach Android SDK. The SDK is in beta; APIs may change between releases.
 
+## 0.2.0-beta.5
+
+### Added
+
+- `SmartCoachRadar.supportsPrivacyMode`: whether the radar has privacy mode (SmartCoach 2
+  only). Use it to show or hide the control.
+- `SmartCoachRadar.isPrivacyModeEnabled`: the privacy mode the radar accepted on this
+  connection. It is `false` on every new connection and after a drop, because the radar turns
+  privacy mode off itself.
+
+### Changed
+
+- `setPrivacyMode` returns once the radar has accepted the command, not as soon as it is
+  queued. It throws `commandFailed` if the radar rejects it or doesn't answer, and
+  `noDeviceConnected` if the radar is lost first.
+- `SmartCoachRadar` gained a constructor parameter, so code built against an earlier beta must
+  be recompiled.
+
+### Fixed
+
+- The SmartCoach 2 freezes and disconnects listed as a known limitation in 0.2.0-beta.3 don't
+  happen on radars with the current firmware.
+
 ## 0.2.0-beta.4
 
 ### Changed

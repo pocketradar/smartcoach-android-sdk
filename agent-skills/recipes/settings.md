@@ -113,7 +113,14 @@ sensitivity; the app owns those values.
   invalid value.
 - **`setSensitivity` throws `featureNotSupported` on SmartCoach 2.** Hide or disable the
   control when `radar.deviceType == DeviceType.smartCoach2`. `setPrivacyMode` is the
-  reverse: it throws `featureNotSupported` on SmartCoach 1.
+  reverse: it throws `featureNotSupported` on SmartCoach 1, so show its control only when
+  `radar.supportsPrivacyMode`.
+- **Privacy mode state lives on the radar.** Bind the control to
+  `radar.isPrivacyModeEnabled`; it updates once the radar accepts the change. The radar
+  starts every connection with privacy mode off and turns it off itself when the connection
+  drops, so call `setPrivacyMode(true)` again after a reconnect if it should stay on. The
+  radar sends no separate acknowledgement: the call returns once the radar accepts the
+  command.
 - **One setting at a time.** Calls are serialized inside the SDK (a second call waits for
   the first); awaiting them in sequence is fine, but don't fire several concurrently from
   the UI and expect ordering.
