@@ -2,6 +2,14 @@
 
 All notable changes to the SmartCoach Android SDK. The SDK is in beta; APIs may change between releases.
 
+## 0.2.0-beta.9
+
+### Fixed
+
+- `setMeasurementUnit` always sends the unit to the radar, as the iOS SDK does. It used to do
+  nothing when the radar already reported that unit, but a SmartCoach 2 can report one unit
+  while its display shows the other, which left the display in the wrong unit.
+
 ## 0.2.0-beta.8
 
 ### Fixed
