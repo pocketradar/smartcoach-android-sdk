@@ -2,6 +2,22 @@
 
 All notable changes to the SmartCoach Android SDK. The SDK is in beta; APIs may change between releases.
 
+## 0.2.0-beta.10
+
+### Fixed
+
+- `startMeasuring` and `stopMeasuring` always send the command to a connected radar. Before, a
+  start was skipped when the SDK already thought the radar was measuring, and a stop sent right
+  after a start could be lost.
+- A SmartCoach 1 stops measuring when it takes a new speed range. If the app's last command was
+  `startMeasuring`, the SDK now starts it again afterwards, including when the range is sent at
+  the same moment as the start.
+
+### Changed
+
+- `SmartCoachRadar.macAddress` for a SmartCoach 1 is now the address the radar reports once
+  connected, as on iOS. Before it reports, it is the Bluetooth address.
+
 ## 0.2.0-beta.9
 
 ### Fixed
