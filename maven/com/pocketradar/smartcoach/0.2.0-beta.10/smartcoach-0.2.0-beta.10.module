@@ -1,0 +1,111 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.pocketradar",
+    "module": "smartcoach",
+    "version": "0.2.0-beta.10",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.2.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.7.3"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.10"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "smartcoach-0.2.0-beta.10.aar",
+          "url": "smartcoach-0.2.0-beta.10.aar",
+          "size": 259992,
+          "sha512": "c69562cf9727980135ba276f7586fa43767e101928f978963dd3062ca42a39fae86ceef3b944de2ce62aa5a680cbbec397d56d64a27b61fa319e0e84a5dad287",
+          "sha256": "6d94d1b81704126970b96107f99d927c432dc0addad786b7bc6144759062b715",
+          "sha1": "782ccb4115dd719bc84136240c20cb629cf3827f",
+          "md5": "19e19cee11af53394b9b9241ab08b5c4"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "androidx.core",
+          "module": "core",
+          "version": {
+            "requires": "1.16.0"
+          }
+        },
+        {
+          "group": "androidx.lifecycle",
+          "module": "lifecycle-livedata-ktx",
+          "version": {
+            "requires": "2.9.3"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-android",
+          "version": {
+            "requires": "1.7.3"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.7.3"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.10"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "smartcoach-0.2.0-beta.10.aar",
+          "url": "smartcoach-0.2.0-beta.10.aar",
+          "size": 259992,
+          "sha512": "c69562cf9727980135ba276f7586fa43767e101928f978963dd3062ca42a39fae86ceef3b944de2ce62aa5a680cbbec397d56d64a27b61fa319e0e84a5dad287",
+          "sha256": "6d94d1b81704126970b96107f99d927c432dc0addad786b7bc6144759062b715",
+          "sha1": "782ccb4115dd719bc84136240c20cb629cf3827f",
+          "md5": "19e19cee11af53394b9b9241ab08b5c4"
+        }
+      ]
+    }
+  ]
+}
